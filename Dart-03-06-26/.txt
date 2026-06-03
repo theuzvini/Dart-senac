@@ -1,0 +1,63 @@
+import 'pessoa.dart';
+
+// class Doenca {
+//     String tipo;
+//     String local;
+    
+//     Doenca(this.tipo, this.local);
+    
+//     void printar(){
+//         print('Esse é o tipo da doença: $tipo');
+//         print('Esse é a região da doença: $local');
+//     }
+
+//     void curar() {
+//         print('doença curada!');
+//     }
+// }
+
+// class Aura extends Doenca {
+//     int danoMental;
+
+//     Aura(super.tipo, super.local, this.danoMental);
+
+//     @override
+//     void printar() {
+//         super.printar();
+//         print('VOCÊ JÁ SOFREU $danoMental DE DANO MENTAL, EU SINTO NOJO DE VOCÊ');
+//     }
+
+
+// }
+
+void main(){
+
+    Pessoa joao = Pessoa('João Petrobras', 12, '12312312367');
+    joao.comer('Frango');
+
+    Pessoa pedro = Pessoa('Pedro', 10, '10101010101010101010101010');
+
+    pedro.comer('Sgroconoffe');
+    // Aura six7 = Aura("EXTREMAMENTE PERIGOSO E CÓMTâJÌL", "CASA DO MAGO", 69420);
+    // six7.printar();
+    // Aura menor = Aura('asda', 'dsadsaad', 1);
+    // menor.printar();
+
+    
+}
+
+class Pessoa {
+  String nome;
+  int idade;
+  String cpf;
+  Pessoa(this.nome, this.idade, this.cpf);
+
+  void cantar(String letra, int quantidade) {
+    for(int i=0; i < quantidade; i++) {
+      print('$nome está cantando: $letra');
+    }
+  }
+  void comer(String comida) {
+    print('$nome está comendo: $comida');
+  }
+}
